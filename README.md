@@ -8,13 +8,4 @@
 
 ---
 
-Hi! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="20px" height="20px"> My name is <a href="https://reeteshsudhakar.com"><strong>Reetesh Sudhakar</strong></a>. I'm an Engineer at Chicago Trading Company. I completed my Bachelor's and Master's in Computer Science at Georgia Tech.
-
-Outside of academics, I'm into ultimate frisbee, debate, music (specifically, [a cappella](https://www.youtube.com/watch?v=un1HidgVOUk) and choral music), and Formula 1!
-
-<!---
-reeteshsudhakar/reeteshsudhakar is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
-https://user-images.githubusercontent.com/86990519/141708091-8fa1cd7e-bc3e-4c47-a0b1-df35d53a9981.mov
-place to get markdown badges: https://github.com/Ileriayo/markdown-badges
---->
+Hi! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="20px" height="20px"> My name is <a href="https://reeteshsudhakar.com"><strong>Reetesh Sudhakar</strong></a>. I'm an Engineer at Chicago Trading Company. I completed my Bachelor's and Master's in Computer Science at Georgia Tech. Outside of academics, I'm into ultimate frisbee, debate, music (specifically, [a cappella](https://www.youtube.com/watch?v=un1HidgVOUk) and choral music), and Formula 1!
